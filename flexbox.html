@@ -1,0 +1,503 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clearwave Clone</title>
+    <style>
+        *{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+body{
+background:#f6fbfa;
+}
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:25px 70px;
+background:white;
+border-bottom:1px solid #eee;
+}
+.logo{
+font-size:32px;
+font-weight:bold;
+}
+nav{
+display:flex;
+gap:40px;
+}
+nav a{
+text-decoration:none;
+color:#444;
+}
+.right{
+display:flex;
+align-items:center;
+gap:20px;
+}
+.signin{
+text-decoration:none;
+color:#333;
+}
+button{
+background:#0b6f5b;
+color:white;
+border:none;
+padding:14px 25px;
+border-radius:30px;
+cursor:pointer;
+}
+.hero{
+display:grid;
+grid-template-columns:1fr 1fr;
+padding:80px;
+gap:60px;
+align-items:center;
+}
+.left h1{
+font-size:85px;
+line-height:1;
+color:#111;
+}
+.left span{
+color:#0b6f5b;
+font-style:italic;
+font-family:Georgia, serif;
+}
+.left p{
+margin-top:30px;
+font-size:24px;
+line-height:1.7;
+color:#666;
+}
+.buttons{
+margin-top:40px;
+display:flex;
+gap:20px;
+}
+.btn1{
+background:#0b6f5b;
+color:white;
+padding:18px 35px;
+border-radius:40px;
+text-decoration:none;
+}
+.btn2{
+border:1px solid #ddd;
+padding:18px 35px;
+border-radius:40px;
+text-decoration:none;
+color:#333;
+}
+.stats{
+margin-top:40px;
+display:flex;
+gap:30px;
+color:#666;
+}
+.card{
+background:white;
+padding:35px;
+border-radius:25px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+.bars{
+display:flex;
+gap:10px;
+margin-top:30px;
+align-items:flex-end;
+height:150px;
+}
+.bars div{
+width:50px;
+height:70px;
+background:#ececec;
+border-radius:5px;
+}
+.bars .green{
+height:120px;
+background:#0b6f5b;
+}
+.bottom{
+display:flex;
+justify-content:space-between;
+margin-top:30px;
+}
+.bottom h2{
+font-size:32px;
+}
+.bottom p{
+color:#777;
+}
+@media(max-width:900px){
+.hero{
+grid-template-columns:1fr;
+padding:40px;
+}
+.left h1{
+font-size:55px;
+}
+header{
+padding:20px;
+flex-wrap:wrap;
+gap:20px;
+}
+nav{
+display:none;
+}
+.stats{
+flex-direction:column;
+}
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+body{
+    background:#f7f8f7;
+}
+.feature-section{
+    width:90%;
+    margin:80px auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:50px;
+}
+.left{
+    width:50%;
+}
+.tag{
+    color:#2d8a69;
+    font-size:14px;
+    font-weight:bold;
+    letter-spacing:2px;
+}
+.left h1{
+    font-size:65px;
+    margin:20px 0;
+    color:#111;
+    line-height:1.1;
+}
+.left h1 span{
+    color:#2d8a69;
+    font-style:italic;
+}
+.left p{
+    font-size:22px;
+    color:#666;
+    line-height:1.7;
+    margin-bottom:30px;
+}
+.left ul{
+    list-style:none;
+}
+.left ul li{
+    margin:15px 0;
+    font-size:20px;
+    color:#333;
+}
+.right{
+    width:50%;
+    background:white;
+    padding:30px;
+    border-radius:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+.top-cards{
+    display:flex;
+    gap:20px;
+}
+.card{
+    flex:1;
+    background:#fff;
+    padding:25px;
+    border-radius:20px;
+    border:1px solid #eee;
+}
+.card h4{
+    color:#777;
+    margin-bottom:15px;
+}
+.card h2{
+    font-size:36px;
+    margin-bottom:20px;
+}
+.line{
+    width:100%;
+    height:5px;
+    background:#1f9b73;
+    border-radius:20px;
+}
+.activity{
+    margin-top:25px;
+}
+.activity h4{
+    margin-bottom:20px;
+    color:#555;
+}
+.item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px;
+    margin-bottom:12px;
+    background:#f5f5f5;
+    border-radius:12px;
+}
+.item button{
+    background:#d8f5e8;
+    border:none;
+    padding:8px 18px;
+    border-radius:20px;
+    color:#1f9b73;
+    font-weight:bold;
+}
+@media(max-width:900px){
+.feature-section{
+    flex-direction:column;
+}
+.left,
+.right{
+    width:100%;
+}
+.left h1{
+    font-size:45px;
+}
+}body{
+    font-family:Arial,sans-serif;
+    background:#f7f8f7;
+}
+.feature{
+    max-width:1200px;
+    margin:100px auto;
+    display:flex;
+    gap:60px;
+    align-items:center;
+}
+.card-box{
+    flex:1;
+    background:white;
+    padding:30px;
+    border-radius:25px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+.content{
+    flex:1;
+}
+.content span{
+    color:#2b8a6d;
+    letter-spacing:2px;
+    font-size:14px;
+    font-weight:600;
+}
+.content h1{
+    font-size:60px;
+    margin:20px 0;
+    line-height:1.1;
+}
+.content h1 i{
+    color:#2b8a6d;
+}
+.content p{
+    color:#666;
+    font-size:20px;
+    line-height:1.7;
+}
+.content ul{
+    list-style:none;
+    margin-top:30px;
+}
+.content li{
+    margin:15px 0;
+    font-size:18px;
+}
+.stats{
+    max-width:1200px;
+    margin:100px auto;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:50px;
+    text-align:center;
+}
+.stat h2{
+    font-size:60px;
+    color:#111;
+}
+.stat h3{
+    margin:15px 0;
+}
+.stat p{
+    color:#777;
+}
+    </style>
+</head>
+<body>
+<header>
+    <div class="logo">clearwave</div>
+    <nav>
+        <a href="#">App</a>
+        <a href="#">Features</a>
+        <a href="#">Pricing</a>
+        <a href="#">Reviews</a>
+        <a href="#">FAQ</a>
+    </nav>
+    <div class="right">
+        <a href="#" class="signin">Sign in</a>
+        <button>Start Free Trial</button>
+    </div>
+</header>
+<section class="hero">
+    <div class="left">
+        <h1>
+            Your workflow,<br>
+            <span>finally clear.</span>
+        </h1>
+        <p>
+            Clearwave unifies your team's projects,
+            data and communication into one calm,
+            focused surface. Less noise, more done.
+        </p>
+        <div class="buttons">
+            <a href="#" class="btn1">Start Free — No Card →</a>
+            <a href="#" class="btn2">▶ See it in action</a>
+        </div>
+        <div class="stats">
+            <span>🛡 SOC 2 Certified</span>
+            <span>⚡ 99.9% Uptime SLA</span>
+            <span>👥 50k+ Teams</span>
+        </div>
+    </div>
+    <div class="right-box">
+        <div class="card">
+            <h3>Team Performance</h3>
+            <div class="bars">
+                <div></div>
+                <div></div>
+                <div></div>
+                <div class="green"></div>
+                <div></div>
+                <div class="green"></div>
+                <div></div>
+                <div class="green"></div>
+            </div>
+            <div class="bottom">
+                <div>
+                    <h2>94%</h2>
+                    <p>Task Rate</p>
+                </div>
+                <div>
+                    <h2>2.4k</h2>
+                    <p>Active Users</p>
+                </div>
+                <div>
+                    <h2>18h</h2>
+                    <p>Saved / week</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<title>ClearWave Section</title>
+<section class="feature-section">
+    <div class="left">
+        <span class="tag">01 — UNIFIED DASHBOARD</span>
+         <h1>
+            Buit for <span>clarity</span> at every  scale
+         </h1>
+         <p>
+            Every feauture is designed to reduce friction and surface what matters.No bloat,no configuration maze
+         </p>
+        <h2>
+            Every metric, one
+            <span>calm</span> surface
+        </h2>
+        <p>
+            Pull data from any source into a single, composable view.
+            Share live dashboards with stakeholders — no exports,
+            no screenshots.
+        </p>
+        <ul>
+            <li>✔ Drag-and-drop widget builder</li>
+            <li>✔ Real-time data sync across all sources</li>
+            <li>✔ Role-based sharing with granular permissions</li>
+        </ul>
+    </div>
+    <div class="right">
+        <div class="top-cards">
+            <div class="card">
+                <h4>Monthly Revenue</h4>
+                <h2>$84.2k</h2>
+                <div class="line"></div>
+            </div>
+            <div class="card">
+                <h4>Active Users</h4>
+                <h2>12,481</h2>
+                <div class="line"></div>
+            </div>
+        </div>
+        <div class="activity">
+            <h4>Recent Activity</h4>
+            <div class="item">
+                <span>Q3 Report synced</span>
+                <button>Done</button>
+            </div>
+            <div class="item">
+                <span>Team review pending</span>
+                <button>Active</button>
+            </div>
+            <div class="item">
+                <span>Analytics export</span>
+                <button>Queued</button>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="feature">
+    <div class="card-box">
+        <!-- Dashboard Card -->
+    </div>
+    <div class="content">
+        <span>03 — TEAM COLLABORATION</span>
+        <h1>
+            Comments, context,
+            and <i>clarity</i>
+        </h1>
+        <p>
+            Annotate anything, assign tasks inline,
+            and resolve conversations without switching tabs.
+        </p>
+        <ul>
+            <li>✓ Inline comments on any data point</li>
+            <li>✓ Threaded task assignments</li>
+            <li>✓ Real-time presence and live cursors</li>
+        </ul>
+    </div>
+</section>
+<section class="stats">
+    <div class="stat">
+        <h2>50k+</h2>
+        <h3>Teams Worldwide</h3>
+        <p>Across 80+ countries</p>
+    </div>
+    <div class="stat">
+        <h2>34%</h2>
+        <h3>Avg. Productivity Gain</h3>
+        <p>Measured in first 30 days</p>
+    </div>
+    <div class="stat">
+        <h2>99.0%</h2>
+        <h3>Uptime SLA</h3>
+        <p>Guaranteed and monitored</p>
+    </div>
+    <div class="stat">
+        <h2>18h</h2>
+        <h3>Saved Per Team Weekly</h3>
+        <p>On average across all plans</p>
+    </div>
+</section>

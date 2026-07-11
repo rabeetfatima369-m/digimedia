@@ -1,0 +1,1320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DigiMedia</title>
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#fff;
+}
+
+.container{
+width:90%;
+margin:auto;
+}
+
+/* Top Bar */
+
+.top-bar{
+background:#f7f7f7;
+padding:12px 0;
+font-size:14px;
+}
+
+.top-bar .container{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.left span{
+margin-right:25px;
+color:#666;
+}
+
+.right i{
+margin-left:15px;
+color:#777;
+cursor:pointer;
+}
+
+/* Navbar */
+
+header{
+background:#fff;
+padding:20px 0;
+box-shadow:0 2px 10px rgba(0,0,0,.08);
+}
+
+.nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-size:38px;
+color:#ff4f7b;
+}
+
+.logo span{
+color:#444;
+}
+
+ul{
+display:flex;
+list-style:none;
+}
+
+ul li{
+margin:0 18px;
+}
+
+ul li a{
+text-decoration:none;
+color:#333;
+font-size:17px;
+font-weight:600;
+}
+
+ul li a:hover{
+color:#ff4f7b;
+}
+
+.btn{
+padding:12px 28px;
+border:2px solid #ff4f7b;
+border-radius:30px;
+text-decoration:none;
+color:#ff4f7b;
+font-weight:bold;
+transition:.4s;
+}
+
+.btn:hover{
+background:#ff4f7b;
+color:#fff;
+}
+
+/* Hero */
+
+.hero{
+padding:90px 0;
+}
+
+.hero-content{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.text{
+width:50%;
+}
+
+.text h4{
+color:#ff4f7b;
+margin-bottom:15px;
+}
+
+.text h1{
+font-size:55px;
+margin-bottom:20px;
+}
+
+.text p{
+color:#666;
+line-height:28px;
+margin-bottom:30px;
+}
+
+.btn2{
+background:#ff4f7b;
+color:#fff;
+padding:14px 35px;
+text-decoration:none;
+border-radius:30px;
+}
+
+.image{
+width:45%;
+}
+
+.image img{
+width:100%;
+}
+
+.seo{
+    padding:80px ;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#fff;
+}
+
+.about{
+    width:100%;
+    padding:80px 120px;
+}
+
+.container{
+    max-width:700px;
+}
+
+h4{
+    color:#4f46e5;
+    font-size:22px;
+    font-weight:bold;
+    margin-bottom:25px;
+    text-transform:uppercase;
+}
+
+h1{
+    font-size:65px;
+    font-weight:700;
+    color:#111;
+    line-height:1.2;
+}
+
+h1 span{
+    color:#4f46e5;
+}
+
+.line{
+    width:70px;
+    height:4px;
+    background:#4f46e5;
+    margin:35px 0;
+    border-radius:5px;
+}
+
+p{
+    color:#777;
+    font-size:24px;
+    line-height:1.9;
+}
+
+.blue{
+    color:#4f46e5;
+}
+
+
+.skills-container {
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+  padding: 50px;
+  font-family: Arial, sans-serif;
+}
+
+.progress-bar {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+/* Purple Progress for Photoshop */
+.photoshop {
+  background: conic-gradient(#5c59f0 288deg, #e0e0e0 0deg); /* 80% of 360deg = 288deg */
+}
+
+/* Orange Progress for Animation */
+.animation {
+  background: conic-gradient(#ff8c42 288deg, #e0e0e0 0deg);
+}
+
+.inner-content {
+  width: 180px;
+  height: 180px;
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.percentage {
+  font-size: 40px;
+  font-weight: bold;
+  color: #333;
+}
+
+.label {
+  font-size: 20px;
+  color: #888;
+}
+.circular-progress {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  /* 90% progress ke liye 324deg use karein (360 * 0.9) */
+  background: conic-gradient(#ff69b4 324deg, #f0f0f0 0deg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.inner-circle {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.percentage {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.label {
+  font-size: 1rem;
+  color: #aaa;
+}
+
+
+
+
+.seo-container{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:50px;
+}
+
+.seo-text{
+    width:50%;
+}
+
+.seo-text h2{
+    color:#ff5a8c;
+    font-size:32px;
+    margin-bottom:20px;
+}
+
+.seo-text p{
+    color:#666;
+    line-height:30px;
+    margin-bottom:20px;
+}
+
+.list{
+    display:flex;
+    gap:60px;
+    margin:30px 0;
+}
+
+.list p{
+    font-weight:600;
+    color:#333;
+}
+
+.seo-img{
+    width:45%;
+}
+
+.seo-img img{
+    width:100%;
+}
+
+.service-box{
+    padding:80px 0;
+}
+
+.service-content{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:60px;
+}
+
+.service-text{
+    width:50%;
+}
+
+.service-text h2{
+    color:#ff5b8a;
+    font-size:34px;
+    margin-bottom:20px;
+}
+
+.service-text p{
+    color:#666;
+    line-height:30px;
+    margin-bottom:20px;
+}
+
+.service-list{
+    display:flex;
+    gap:50px;
+    margin:25px 0;
+}
+
+.service-list ul{
+    list-style:none;
+}
+
+.service-list li{
+    margin:15px 0;
+    font-weight:600;
+}
+
+.service-image{
+    width:45%;
+}
+
+.service-image img{
+    width:100%;
+}
+
+.car-section{
+    padding:80px 0;
+    background:#fff;
+}
+
+.car-content{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:60px;
+}
+
+.car-text{
+    width:50%;
+}
+
+.car-text h2{
+    color:#ff5b8a;
+    font-size:34px;
+    margin-bottom:20px;
+}
+
+.car-text p{
+    color:#666;
+    line-height:30px;
+    margin-bottom:20px;
+}
+
+.car-list{
+    display:flex;
+    gap:60px;
+    margin:25px 0;
+}
+
+.car-list p{
+    margin:12px 0;
+    font-weight:600;
+    color:#333;
+}
+
+.car-image{
+    width:45%;
+}
+
+.car-image img{
+    width:100%;
+}
+
+
+.shopping{
+    padding:80px 0;
+    background:#fff;
+}
+
+.shopping-content{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:60px;
+}
+
+.shopping-text{
+    width:50%;
+}
+
+.shopping-text h2{
+    color:#ff5b8a;
+    font-size:34px;
+    margin-bottom:20px;
+}
+
+.shopping-text p{
+    color:#666;
+    line-height:30px;
+    margin-bottom:20px;
+}
+
+.shopping-list{
+    display:flex;
+    gap:60px;
+    margin:25px 0;
+}
+
+.shopping-list p{
+    margin:12px 0;
+    font-weight:600;
+    color:#333;
+}
+
+.shopping-image{
+    width:45%;
+}
+
+.shopping-image img{
+    width:100%;
+}
+
+.travel{
+    padding:80px 0;
+    background:#fff;
+}
+
+.travel-content{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:60px;
+}
+
+.travel-text{
+    width:50%;
+}
+
+.travel-text h2{
+    color:#ff5a8c;
+    font-size:34px;
+    margin-bottom:20px;
+}
+
+.travel-text p{
+    color:#666;
+    line-height:30px;
+    margin-bottom:20px;
+}
+
+.travel-list{
+    display:flex;
+    gap:60px;
+    margin:25px 0;
+}
+
+.travel-list p{
+    margin:12px 0;
+    font-weight:600;
+    color:#333;
+}
+
+.travel-image{
+    width:45%;
+}
+
+.travel-image img{
+    width:100%;
+    display:block;
+}
+
+.comment-section{
+    width:100%;
+    padding:100px 20px;
+    background:linear-gradient(90deg,#ff6aa2,#7b5cff);
+    text-align:center;
+}
+
+.comment-section h5{
+    color:#fff;
+    font-size:16px;
+    margin-bottom:10px;
+    letter-spacing:1px;
+}
+
+.comment-section h1{
+    color:#fff;
+    font-size:45px;
+    margin-bottom:40px;
+}
+
+.comment-box{
+    width:700px;
+    max-width:90%;
+    margin:auto;
+    display:flex;
+    background:#fff;
+    border-radius:50px;
+    overflow:hidden;
+}
+
+.comment-box input{
+    flex:1;
+    padding:20px;
+    border:none;
+    outline:none;
+    font-size:18px;
+}
+
+.comment-box button{
+    width:220px;
+    border:none;
+    background:#5b4bff;
+    color:#fff;
+    font-size:18px;
+    cursor:pointer;
+}
+
+.comment-box button:hover{
+    background:#4535e0;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#fff;
+}
+
+.projects{
+    width:90%;
+    margin:60px auto;
+}
+
+.projects h5{
+    color:#6c63ff;
+    font-size:15px;
+    margin-bottom:10px;
+}
+
+.projects h1{
+    font-size:45px;
+    color:#222;
+}
+
+.projects h1 span{
+    color:#7a5cff;
+}
+
+.line{
+    width:80px;
+    height:4px;
+    background:#7a5cff;
+    margin:20px 0 40px;
+    border-radius:5px;
+}
+
+.project-box{
+    display:flex;
+    gap:25px;
+    overflow-x:auto;
+    scroll-behavior:smooth;
+    padding-bottom:20px;
+}
+
+.project-box::-webkit-scrollbar{
+    height:8px;
+}
+
+.project-box::-webkit-scrollbar-thumb{
+    background:#7a5cff;
+    border-radius:10px;
+}
+
+.card{
+    min-width:250px;
+    background:#fff;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:260px;
+    object-fit:cover;
+}
+
+.card h3{
+    text-align:center;
+    margin-top:20px;
+    color:#222;
+}
+
+.card p{
+    text-align:center;
+    color:#777;
+    margin:10px 0 20px;
+}
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f8f8f8;
+}
+
+.blog{
+    width:90%;
+    margin:60px auto;
+    display:flex;
+    gap:40px;
+}
+
+.left-box{
+    width:60%;
+    background:#fff;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+}
+
+.left-box img{
+    width:100%;
+    display:block;
+}
+
+.content{
+    padding:25px;
+}
+
+.tag{
+    background:#635bff;
+    color:#fff;
+    padding:8px 18px;
+    border-radius:20px;
+    font-size:14px;
+}
+
+.date{
+    float:right;
+    color:#888;
+    margin-top:8px;
+}
+
+.content h2{
+    margin:25px 0 15px;
+    color:#222;
+}
+
+.content p{
+    color:#666;
+    line-height:1.8;
+}
+
+.author{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-top:25px;
+}
+
+.author img{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+.author h4{
+    color:#222;
+}
+
+.author p{
+    color:#666;
+    font-size:14px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 30px;
+    border:2px solid #ff6a95;
+    color:#ff6a95;
+    border-radius:30px;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#ff6a95;
+    color:#fff;
+}
+
+.right-box{
+    width:40%;
+    display:flex;
+    flex-direction:column;
+    gap:30px;
+}
+
+.small-card{
+    display:flex;
+    gap:20px;
+    background:#fff;
+    padding:15px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+}
+
+.small-card img{
+    width:170px;
+    height:140px;
+    object-fit:cover;
+    border-radius:15px;
+}
+
+.small-card h3{
+    margin:15px 0 10px;
+    color:#222;
+}
+
+.small-card p{
+    color:#666;
+}
+
+@media(max-width:768px){
+    .blog{
+        flex-direction:column;
+    }
+
+    .left-box,
+    .right-box{
+        width:100%;
+    }
+
+    .small-card{
+        flex-direction:column;
+    }
+
+    .small-card img{
+        width:100%;
+        height:auto;
+    }
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#fff;
+}
+
+.contact{
+    width:100%;
+    padding:80px 8%;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.title h5{
+    color:#5b4df7;
+    font-size:18px;
+    margin-bottom:10px;
+}
+
+.title h1{
+    font-size:48px;
+    color:#222;
+}
+
+.title h1 span{
+    color:#5b4df7;
+}
+
+.line{
+    width:80px;
+    height:4px;
+    background:#5b4df7;
+    margin:20px auto;
+    border-radius:20px;
+}
+
+.contact-box{
+    display:flex;
+    gap:40px;
+    align-items:flex-start;
+}
+
+.map{
+    flex:1;
+}
+
+.map iframe{
+    width:100%;
+    height:600px;
+    border:none;
+    border-radius:20px;
+}
+
+.form-area{
+    flex:1;
+    background:#fff;
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 10px 30px rgba(0,0,0,.1);
+}
+
+.cards{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:30px;
+}
+
+.card{
+    width:31%;
+    text-align:center;
+    padding:20px;
+    border-radius:15px;
+    background:#fff;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.card i{
+    font-size:28px;
+    color:#ff4f8b;
+    margin-bottom:10px;
+}
+
+.card h4{
+    font-size:16px;
+    color:#444;
+}
+
+.row{
+    display:flex;
+    gap:20px;
+}
+
+.row input,
+.row textarea,
+form input{
+    width:100%;
+    padding:15px;
+    border:1px solid #ddd;
+    border-radius:30px;
+    margin-bottom:20px;
+    outline:none;
+    font-size:15px;
+}
+
+.row textarea{
+    height:130px;
+    resize:none;
+    border-radius:20px;
+}
+
+button{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:30px;
+    background:#ff4f8b;
+    color:#fff;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#5b4df7;
+}
+
+@media(max-width:900px){
+
+.contact-box{
+    flex-direction:column;
+}
+
+.cards{
+    flex-direction:column;
+    gap:20px;
+}
+
+.card{
+    width:100%;
+}
+
+.row{
+    flex-direction:column;
+}
+
+.title h1{
+    font-size:34px;
+}
+
+.map iframe{
+    height:350px;
+}
+}
+
+</style>
+</head>
+<body>
+<!-- Top Bar -->
+<div class="top-bar">
+<div class="container">
+<div class="left">
+<span><i class="fa-solid fa-envelope"></i> digimedia@company.com</span>
+<span><i class="fa-solid fa-phone"></i> 010-020-0340</span>
+</div>
+
+<div class="right">
+<i class="fab fa-facebook-f"></i>
+<i class="fab fa-behance"></i>
+<i class="fab fa-twitter"></i>
+<i class="fab fa-instagram"></i>
+</div>
+</div>
+</div>
+
+<!-- Navbar -->
+<header>
+<div class="container nav">
+
+<h2 class="logo">Digi<span>Media</span></h2>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">About</a></li>
+<li><a href="#">Services</a></li>
+<li><a href="#">Projects</a></li>
+<li><a href="#">Blog</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+
+<a href="#" class="btn">Free Quote</a>
+
+</div>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+
+<div class="container hero-content">
+
+<div class="text">
+
+<h4>DIGITAL MEDIA AGENCY</h4>
+
+<h1>We Boost Your Website Traffic</h1>
+
+<p>
+  This template is brought to you by templatemo website.Feel free to use this  for a commercial purpose.You are not allowed to redistributed the template ZIP file  on any other template website.
+  <br>Thank you.
+</p>
+
+<a href="#" class="btn2">Free Quote</a>
+
+</div>
+
+<div class="image">
+
+<img src="https://templatemo.com/templates/templatemo_568_digimedia/assets/images/slider-dec.png" alt="">
+
+</div>
+
+</div>
+
+</section>
+
+<section class="about">
+  <div class="container">
+    <img src="https://templatemo.com/templates/templatemo_568_digimedia/assets/images/about-dec.png" alt="about">
+    </div>
+  <h4>ABOUT US</h4>
+  <h1>Who is digi media<span>agency</span></h1>
+<div class="line"></div>
+<p>
+  we hope this DigiMedia template is useful for your work.
+  You can use this template for any purpose.
+  You may <span class="blue">contribute a  little amount</span> via payPal to<span class="blue">Support
+  TemplateMo</span> in creating new templates regularly.
+</p>
+</div>
+<div class="skills-container">
+  <!-- Photoshop Circle -->
+  <div class="skill-item">
+    <div class="progress-bar photoshop">
+      <div class="inner-content">
+        <span class="percentage">80%</span>
+        <span class="label">Photoshop</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Animation Circle -->
+  <div class="skill-item">
+    <div class="progress-bar animation">
+      <div class="inner-content">
+        <span class="percentage">80%</span>
+        <span class="label">Animation</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="circular-progress">
+  <div class="inner-circle">
+    <div class="percentage">90%</div>
+    <div class="label">Coding</div>
+  </div>
+</div>
+</section>
+
+
+<section class="comment-section">
+
+    <h5>GET YOUR FREE QUOTE</h5>
+    <h1>Grow With Us Now</h1>
+
+    <div class="comment-box">
+        <input type="text" placeholder="Add Comments">
+        <button>Add Comments</button>
+    </div>
+
+</section>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Recent Projects</title>
+
+<section class="projects">
+
+<h5>OUR PORTFOLIO</h5>
+<h1>See Our Recent <span>Projects</span></h1>
+
+<div class="line"></div>
+
+<div class="project-box">
+
+<div class="card">
+<img src="https://templatemo.com/templates/templatemo_568_digimedia/assets/images/portfolio-04.jpg" alt="">
+<h3>Website  Builder</h3>
+<p>Marketing</p>
+</div>
+
+<div class="card">
+<img src="https://templatemo.com/templates/templatemo_568_digimedia/assets/images/portfolio-01.jpg" alt="">
+<h3>Website Builder</h3>
+<p>Marketing</p>
+</div>
+
+<div class="card">
+<img src="https://templatemo.com/templates/templatemo_568_digimedia/assets/images/portfolio-02.jpg" alt="">
+<h3>Website Builder</h3>
+<p>Marketing</p>
+</div>
+
+<div class="card">
+<img src="https://templatemo.com/templates/templatemo_568_digimedia/assets/images/portfolio-03.jpg" alt="">
+<h3>Website Builder</h3>
+<p>Marketing</p>
+</div>
+
+<div class="card">
+<img src="https://templatemo.com/templates/templatemo_568_digimedia/assets/images/portfolio-02.jpg" alt="">
+<h3>Website Builder</h3>
+<p>Marketing</p>
+</div>
+
+</div>
+
+</section>
+    <title>Blog Section</title>
+
+<section class="blog">
+
+    <div class="left-box">
+
+        <img src="https://templatemo.com/templates/templatemo_568_digimedia/assets/images/blog-post-01.jpg" alt="Blog Image">
+
+        <div class="content">
+
+            <span class="tag">SEO Analysis</span>
+
+            <span class="date">03 August 2021</span>
+
+            <h2>Lorem Ipsum Dolor Sit Amet, Consectetur Adipisicing</h2>
+
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Sed do eiusmod tempor incididunt ut labore.
+            </p>
+
+            <div class="author">
+
+                <img src="https://templatemo.com/templates/templatemo_568_digimedia/assets/images/blog-post-02.jpg" alt="Profile">
+
+                </div>
+                    <p>email@gmail.com</p>
+                </div>
+
+            </div>
+
+            <a href="#" class="btn">Discover More</a>
+
+        </div>
+
+    </div>
+
+    <div class="right-box">
+
+        <div class="small-card">
+
+            <img src="https://templatemo.com/templates/templatemo_568_digimedia/assets/images/blog-post-03.jpg" alt="">
+
+            <div>
+
+                <span class="tag">SEO Analysis</span>
+
+                <h3>Lorem Ipsum Dolor Sit Amet</h3>
+
+                <p>email@gmail.com</p>
+
+            </div>
+
+        </div>
+
+        <div class="small-card">  
+
+            <img src=https://templatemo.com/templates/templatemo_568_digimedia/assets/images/blog-post-03.jpg"" alt="">
+
+            <div>
+
+                <span class="tag">SEO Analysis</span>
+
+                <h3>Lorem Ipsum Dolor Sit Amet</h3>
+
+                <p>email@gmail.com</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<title>Contact Us</title>
+
+<section class="contact">
+
+<div class="title">
+
+<h5>CONTACT US</h5>
+
+<h1>Get In Touch With Us <span>Now</span></h1>
+
+<div class="line"></div>
+
+</div>
+
+<div class="contact-box">
+
+<div class="map">
+
+<iframe
+src="https://templatemo.com/templates/templatemo_568_digimedia/assets/images/contact-dec.png"
+allowfullscreen=""
+loading="lazy">
+</iframe>
+
+</div>
+
+<div class="form-area">
+
+<div class="cards">
+
+<div class="card">
+<i class="fa-solid fa-phone"></i>
+<h4>010-020-0340</h4>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-envelope"></i>
+<h4>our@email.com</h4>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-location-dot"></i>
+<h4>123 Rio de Janeiro</h4>
+</div>
+
+</div>
+
+<form>
+
+<div class="row">
+
+<input type="text" placeholder="Name">
+
+<textarea placeholder="Message"></textarea>
+
+</div>
+
+<input type="email" placeholder="Your Email">
+
+<input type="text" placeholder="Subject">
+
+<button>Send Message Now</button>
+
+</form>
+
+</div>
+
+</div>
+
+</section>
+</body>
+</html>

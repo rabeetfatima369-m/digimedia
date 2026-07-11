@@ -1,0 +1,175 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luminary Style Grid</title>
+    <style>
+        *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#0f1117;
+    color:white;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 8%;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+button{
+    background:#6c63ff;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:30px;
+    cursor:pointer;
+}
+
+.hero{
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero h1{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    color:#bdbdbd;
+    font-size:18px;
+}
+
+.grid-container{
+    width:90%;
+    margin:50px auto;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.card{
+    background:#171b25;
+    padding:40px;
+    border-radius:20px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h2{
+    margin-bottom:15px;
+}
+
+.card p{
+    color:#bdbdbd;
+    line-height:1.6;
+}
+
+@media(max-width:900px){
+
+.grid-container{
+    grid-template-columns:1fr;
+}
+
+.hero h1{
+    font-size:40px;
+}
+
+nav{
+    flex-direction:column;
+    gap:20px;
+}
+
+}
+    </style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <div class="logo">Luminary</div>
+
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Features</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">Reviews</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+
+        <button>Get Started</button>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Workflows that <span>think ahead</span></h1>
+    <p>
+        Luminary connects your tools,automates the repetitive,and surface insights before you know to ask.Builtfor teams that refuse to settle.
+    </p>
+</section>
+
+<section class="grid-container">
+
+    <div class="card">
+        <h2>Automation</h2>
+        <p>Create workflows with drag and drop tools.</p>
+    </div>
+
+    <div class="card">
+        <h2>Analytics</h2>
+        <p>Track growth and monitor performance.</p>
+    </div>
+
+    <div class="card">
+        <h2>Collaboration</h2>
+        <p>Work together with your team in real-time.</p>
+    </div>
+
+    <div class="card">
+        <h2>Security</h2>
+        <p>Enterprise-grade security and privacy.</p>
+    </div>
+
+    <div class="card">
+        <h2>Integrations</h2>
+        <p>Connect with hundreds of tools instantly.</p>
+    </div>
+
+    <div class="card">
+        <h2>Support</h2>
+        <p>24/7 customer support whenever needed.</p>
+    </div>
+    <img src="image.jpg" alt="Picture">
+    INTELLIGENT Automation<br>
+    Build workflow <h2> in minutes,not months</h2>
+    <p>Visual pipeline builder with conditional logic,branching,ana AI-assisted step suggestion.Connect any data source and let Luminary handle the orchestration. </p>
+</section>
+
+</body>
+</html>

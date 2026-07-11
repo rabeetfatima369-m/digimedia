@@ -1,0 +1,971 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>First Portfolio</title>
+    <style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+body{
+    background:#f5f5f5;
+}
+/* Navbar */
+nav{
+    width:90%;
+    margin:20px auto;
+    background:#fff;
+    padding:20px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-radius:20px;
+}
+.logo{
+    font-size:45px;
+    font-weight:bold;
+}
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:30px;
+}
+nav a{
+    text-decoration:none;
+    color:#666;
+    font-weight:bold;
+}
+.active{
+    color:#1bc7a4;
+    border-bottom:3px solid #1bc7a4;
+    padding-bottom:5px;
+}
+.phone{
+    border:2px solid #1bc7a4;
+    padding:12px 30px;
+    border-radius:50px;
+    color:#1bc7a4;
+    font-weight:bold;
+}
+/* Hero */
+.hero{
+    background:#5a5db6;
+    min-height:85vh;
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    overflow:hidden;
+    position:relative;
+}
+.hero::before{
+    content:"";
+    position:absolute;
+    width:120%;
+    height:500px;
+    background:#1bc7a4;
+    border-radius:50%;
+    bottom:-220px;
+    left:-10%;
+}
+.left{
+    z-index:2;
+}
+.bubble{
+    background:#fff;
+    padding:20px 30px;
+    border-radius:50px;
+    margin-bottom:20px;
+    font-weight:bold;
+}
+.hello{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    font-size:35px;
+}
+.hello img{
+    width:70px;
+    height:70px;
+    border-radius:50%;
+}
+.work{
+    font-size:30px;
+    color:#1bc7a4;
+}
+button{
+    background:#5a5db6;
+    color:#fff;
+    border:none;
+    padding:15px 35px;
+    border-radius:40px;
+    font-size:18px;
+    cursor:pointer;
+}
+.right{
+    position:relative;
+    z-index:2;
+}
+.circle{
+    width:450px;
+    height:450px;
+    background:#fff;
+    border-radius:50%;
+}
+.right img{
+    position:absolute;
+    bottom:0;
+    left:20px;
+    width:450px;
+}
+/* About Section */
+.about{
+    width:90%;
+    margin:50px auto;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+}
+.about-img img{
+    width:100%;
+    border-radius:25px;
+}
+.story-box{
+    background:#1bc7a4;
+    color:white;
+    padding:30px;
+    border-radius:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+.story-box img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+}
+.about-content h1{
+    margin:30px 0 20px;
+    font-size:50px;
+}
+.about-content p{
+    color:#666;
+    line-height:1.8;
+    font-size:18px;
+}
+.companies{
+    width:100%;
+    min-height:500px;
+    background:#f5f5f5;
+    text-align:center;
+    padding:100px 50px;
+}
+.companies h1{
+    font-size:55px;
+    font-weight:700;
+    margin-bottom:80px;
+    color:#000;
+}
+.company-logos{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:90px;
+    flex-wrap:wrap;
+}
+.company-logos img{
+    max-width:170px;
+    height:auto;
+    transition:0.3s;
+}
+.company-logos img:hover{
+    transform:scale(1.1);
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+/* Navbar */
+
+.navbar{
+    width:90%;
+    margin:20px auto;
+    background:#fff;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 40px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+.logo{
+    font-size:40px;
+}
+
+.menu{
+    display:flex;
+    list-style:none;
+    gap:35px;
+}
+
+.menu a{
+    text-decoration:none;
+    color:#666;
+    font-weight:bold;
+}
+
+.phone-btn{
+    padding:15px 30px;
+    border:2px solid #17c3a5;
+    border-radius:30px;
+    background:white;
+    color:#17c3a5;
+    font-size:18px;
+    font-weight:bold;
+}
+
+/* About */
+
+.about{
+    width:90%;
+    margin:50px auto;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+}
+
+.info-box{
+    background:#fff;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.info-box h2{
+    padding:25px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th,td{
+    padding:20px;
+    border:1px solid #eee;
+    text-align:left;
+}
+
+th{
+    color:#17c3a5;
+}
+
+.stats{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+}
+
+.stat-box{
+    padding:40px;
+    border:1px solid #eee;
+}
+
+.stat-box h1{
+    font-size:70px;
+}
+
+.stat-box p{
+    color:#17c3a5;
+    margin-top:10px;
+}
+
+/* Services */
+
+.service-title{
+    width:75%;
+    margin:40px auto;
+    background:#17c3a5;
+    color:white;
+    border-radius:20px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+    padding:25px;
+}
+
+.service-title img{
+    width:130px;
+    height:130px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+.service-title h1{
+    font-size:60px;
+}
+
+.service-grid{
+    width:75%;
+    margin:auto;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    padding:40px;
+}
+
+.card h2{
+    font-size:45px;
+    margin-bottom:20px;
+}
+
+.card p{
+    color:#666;
+    line-height:1.8;
+}
+
+.card button{
+    margin-top:30px;
+    padding:15px 30px;
+    border:2px solid #ddd;
+    background:white;
+    border-radius:30px;
+    font-size:16px;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+.navbar{
+    width:90%;
+    margin:20px auto;
+    background:#fff;
+    padding:20px 40px;
+    border-radius:15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 3px 10px rgba(0,0,0,.1);
+}
+
+.logo{
+    font-size:40px;
+    font-weight:bold;
+}
+
+.menu{
+    list-style:none;
+    display:flex;
+    gap:35px;
+}
+
+.menu a{
+    text-decoration:none;
+    color:#555;
+    font-weight:600;
+}
+
+.menu .active{
+    color:#1abc9c;
+    border-bottom:3px solid #1abc9c;
+    padding-bottom:5px;
+}
+
+.phone{
+    border:2px solid #1abc9c;
+    padding:12px 25px;
+    border-radius:30px;
+    color:#1abc9c;
+    font-weight:bold;
+}
+
+.services{
+    width:80%;
+    margin:50px auto;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:30px;
+}
+
+.card{
+    background:#fff;
+    padding:40px;
+    border-radius:20px;
+    position:relative;
+    min-height:380px;
+}
+
+.top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.top h2{
+    font-size:45px;
+}
+
+.top span{
+    background:#4d57c8;
+    color:#fff;
+    padding:10px 20px;
+    border-radius:20px;
+}
+
+hr{
+    margin:20px 0;
+    border:1px solid #eee;
+}
+
+.card p{
+    color:#666;
+    line-height:1.8;
+    font-size:20px;
+}
+
+button{
+    margin-top:30px;
+    padding:15px 35px;
+    border:2px solid #ddd;
+    border-radius:40px;
+    background:#fff;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.icon{
+    position:absolute;
+    right:50px;
+    bottom:40px;
+    font-size:90px;
+    color:#111;
+}
+.projects{
+    background:#f5f5f5;
+    padding:80px 50px;
+}
+
+.project-heading{
+    width:60%;
+    margin:0 auto 50px;
+    background:#14c7a3;
+    border-radius:15px;
+    padding:25px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:30px;
+}
+
+.project-heading img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+.project-heading h1{
+    color:white;
+    font-size:55px;
+}
+
+.project-container{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.card span{
+    color:#14c7a3;
+    font-weight:bold;
+    font-size:14px;
+}
+
+.card h2{
+    font-size:45px;
+    margin:10px 0 30px;
+}
+
+.card img{
+    width:100%;
+    border-radius:20px;
+    transform:rotate(-8deg);
+    transition:.4s;
+}
+
+.card img:hover{
+    transform:rotate(0deg) scale(1.05);
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+.contact-section{
+    width:90%;
+    margin:50px auto;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+}
+
+.contact-info{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    background:#fff;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.left-box,
+.right-box{
+    padding:35px;
+}
+
+.left-box{
+    border-right:1px solid #eee;
+}
+
+h4{
+    margin-bottom:20px;
+    font-size:16px;
+}
+
+.tags{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-bottom:40px;
+}
+
+.tags span{
+    padding:10px 18px;
+    border:1px solid #ddd;
+    border-radius:30px;
+}
+
+.social{
+    display:flex;
+    gap:15px;
+    margin-bottom:40px;
+}
+
+.social a{
+    width:45px;
+    height:45px;
+    border:1px solid #ddd;
+    border-radius:50%;
+    text-decoration:none;
+    color:#000;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.left-box p,
+.right-box p{
+    color:#666;
+    line-height:1.7;
+    margin-bottom:30px;
+}
+
+.contact-form{
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+}
+
+.input-row{
+    display:flex;
+    gap:20px;
+}
+
+.input-row input{
+    width:100%;
+    padding:18px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    font-size:16px;
+}
+
+.service-row{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:15px;
+}
+
+.service-box{
+    background:#fff;
+    border:1px solid #ddd;
+    border-radius:8px;
+    padding:25px;
+    text-align:center;
+    font-size:18px;
+}
+
+textarea{
+    width:100%;
+    height:180px;
+    padding:20px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    resize:none;
+    font-size:16px;
+}
+
+button{
+    width:150px;
+    padding:15px;
+    border:none;
+    border-radius:40px;
+    background:#14c7a3;
+    color:#fff;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    align-self:flex-end;
+}
+
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">First</div>
+        <ul>
+            <li><a href="#" class="active">HOME</a></li>
+            <li><a href="#">ABOUT</a></li>
+            <li><a href="#">SERVICES</a></li>
+            <li><a href="#">PROJECTS</a></li>
+            <li><a href="#">CONTACT</a></li>
+        </ul>
+        <div class="phone">
+            120-240-9600
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="left">
+            <div class="bubble hello">
+                <img src="https://templatemo.com/templates/templatemo_578_first_portfolio/images/happy-bearded-young-man.jpg">
+                <span>Hello friend!</span>
+            </div>
+            <div class="bubble work">
+                I'm available for freelance work.
+            </div>
+            <button>Let's Begin</button>
+        </div>
+        <div class="right">
+            <div class="circle"></div>
+            <img src="https://templatemo.com/templates/templatemo_578_first_portfolio/images/portrait-happy-excited-man-holding-laptop-computer.png" alt="">
+        </div>
+    </section>
+    <!-- About Section -->
+    <section class="about">
+        <div class="about-img">
+            <img src="https://templatemo.com/templates/templatemo_578_first_portfolio/images/couple-working-from-home-together-sofa.jpg">
+        </div>
+        <div class="about-content">
+            <div class="story-box">
+                <h2>My Story</h2>
+                <img src="https://templatemo.com/templates/templatemo_578_first_portfolio/images/happy-bearded-young-man.jpg" alt="">
+            </div>
+            <h1>a little bit about Joshua</h1>
+            <p>
+                This one-page HTML portfolio is provided by TemplateMo.
+                This layout is based on Bootstrap CSS and JS libraries.
+            </p>
+            <p>
+                You are allowed to use this template for your websites.
+            </p>
+        </div>
+    </section>
+<section class="companies">
+    <h1>Companies I've had worked</h1>
+    <div class="company-logos">
+        <img src="https://templatemo.com/templates/templatemo_578_first_portfolio/images/clients/cachet.svg" alt="cachet">
+        <img src="https://templatemo.com/templates/templatemo_578_first_portfolio/images/clients/guitar-center.svg" alt="Guitar Center">
+        <img src="https://templatemo.com/templates/templatemo_578_first_portfolio/images/clients/tokico.svg">
+        <img src="https://templatemo.com/templates/templatemo_578_first_portfolio/images/clients/shopify.svg"  alt="Shopify">
+        <img src="https://templatemo.com/templates/templatemo_578_first_portfolio/images/clients/profil-rejser.svg" alt="Profil Rejser">
+    </div>
+</section>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>First </title>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <h1 class="logo">First</h1>
+
+        <ul class="menu">
+            <li><a href="#">HOME</a></li>
+            <li><a href="#">ABOUT</a></li>
+            <li><a href="#">SERVICES</a></li>
+            <li><a href="#">PROJECTS</a></li>
+            <li><a href="#">CONTACT</a></li>
+        </ul>
+
+        <button class="phone-btn">120-240-9600</button>
+    </nav>
+
+    <!-- About Section -->
+    <section class="about">
+
+        <div class="info-box">
+            <h2>Information</h2>
+
+            <table>
+                <tr>
+                    <th>Name</th>
+                    <td>Joshua Morgan</td>
+                </tr>
+
+                <tr>
+                    <th>Birthday</th>
+                    <td>Aug 12, 1986</td>
+                </tr>
+
+                <tr>
+                    <th>Phone</th>
+                    <td>120-240-9600</td>
+                </tr>
+
+                <tr>
+                    <th>Email</th>
+                    <td>hello@josh.design</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="stats">
+            <div class="stat-box">
+                <h1>20+</h1>
+                <p>Years of Experiences</p>
+            </div>
+
+            <div class="stat-box">
+                <h1>245</h1>
+                <p>Happy Customers</p>
+            </div>
+
+            <div class="stat-box">
+                <h1>640</h1>
+                <p>Projects Finished</p>
+            </div>
+
+            <div class="stat-box">
+                <h1>72+</h1>
+                <p>Digital Awards</p>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Services -->
+    <section class="services">
+
+        <div class="service-title">
+            <img src="https://templatemo.com/templates/templatemo_578_first_portfolio/images/handshake-man-woman-after-signing-business-contract-closeup.jpg" alt="">
+            <h1>Services</h1>
+        </div>
+        <div class="card">
+            <div class="top">
+                <h2>Websites</h2>
+                <span>$2,400</span>
+            </div>
+            <hr>
+            <p>
+                You may want to explore free HTML CSS templates for your website.
+            </p>
+
+            <button>Discover More</button>
+
+            <div class="icon">🌐</div>
+        </div>
+
+        <div class="card">
+            <div class="top">
+                <h2>Branding</h2>
+                <span>$1,200</span>
+            </div>
+
+            <hr>
+
+            <p>
+                You can explore more CSS templates by browsing different tags.
+            </p>
+
+            <button>Discover More</button>
+
+            <div class="icon">💡</div>
+        </div>
+
+        <div class="card">
+            <div class="top">
+                <h2>Ecommerce</h2>
+                <span>$3,600</span>
+            </div>
+
+            <hr>
+
+            <p>
+                If you need a customized ecommerce website feel free to discuss.
+            </p>
+
+            <button>Discover More</button>
+
+            <div class="icon">📱</div>
+        </div>
+
+        <div class="card">
+            <div class="top">
+                <h2>SEO</h2>
+                <span>$1,450</span>
+            </div>
+
+            <hr>
+
+            <p>
+                We will help your website rank higher on search engines.
+            </p>
+
+            <button>Discover More</button>
+
+            <div class="icon">G</div>
+        </div>
+
+    </section>
+<section class="projects">
+
+    <div class="project-heading">
+        <img src="https://templatemo.com/templates/templatemo_578_first_portfolio/images/white-desk-work-study-aesthetics.jpg" alt="">
+        <h1>Projects</h1>
+    </div>
+
+    <div class="project-container">
+
+        <div class="card">
+            <span>BRANDING</span>
+            <h2>Zoik Agency</h2>
+            <img src="https://templatemo.com/templates/templatemo_578_first_portfolio/images/projects/nikhil-KO4io-eCAXA-unsplash.jpg" alt="">
+        </div>
+
+        <div class="card">
+            <span>PHOTOGRAPHY</span>
+            <h2>The Watch</h2>
+            <img src="https://templatemo.com/templates/templatemo_578_first_portfolio/images/projects/the-5th-IQYR7N67dhM-unsplash.jpg" alt="">
+        </div>
+
+        <div class="card">
+            <span>WEBSITE</span>
+            <h2>Polo</h2>
+            <img src="https://templatemo.com/templates/templatemo_578_first_portfolio/images/projects/true-agency-9Bjog5FZ-oc-unsplash.jpg" alt="">
+        </div>
+
+    </div>
+
+</section>
+
+<section class="contact-section">
+
+    <div class="contact-info">
+
+        <div class="left-box">
+            <h4>SERVICES</h4>
+
+            <div class="tags">
+                <span>Websites</span>
+                <span>Branding</span>
+                <span>Ecommerce</span>
+                <span>SEO</span>
+            </div>
+
+            <h4>STAY CONNECTED</h4>
+
+            <div class="social">
+                <a href="#">T</a>
+                <a href="#">I</a>
+                <a href="#">P</a>
+                <a href="#">Y</a>
+            </div>
+
+            <h4>START A PROJECT</h4>
+            <p>I'm available for freelance projects</p>
+        </div>
+
+        <div class="right-box">
+            <h4>ABOUT</h4>
+            <p>
+                Joshua is a professional web developer.
+                Feel free to get in touch with me.
+            </p>
+
+            <h4>EMAIL</h4>
+            <p>hello@josh.design</p>
+
+            <h4>CALL</h4>
+            <p>120-240-9600</p>
+        </div>
+
+    </div>
+
+    <div class="contact-form">
+
+        <div class="input-row">
+            <input type="text" placeholder="Name">
+            <input type="email" placeholder="Email address">
+        </div>
+
+        <div class="service-row">
+            <div class="service-box">🌐 Websites</div>
+            <div class="service-box">💡 Branding</div>
+            <div class="service-box">📱 Ecommerce</div>
+            <div class="service-box">G SEO</div>
+        </div>
+
+        <textarea placeholder="Tell me about the project"></textarea>
+
+        <button>Send</button>
+
+    </div>
+
+</section>
+
+
+</body>
+</html>
